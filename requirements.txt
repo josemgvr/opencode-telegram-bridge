@@ -1,0 +1,2 @@
+# Linux encryption; the bridge uses the Python standard library for other operations.
+cryptography>=43

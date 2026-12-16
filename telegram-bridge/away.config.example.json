@@ -1,0 +1,18 @@
+{
+  "schema_version": 2,
+  "user_id": null,
+  "bot_id": null,
+  "notifications": {
+    "permission_request": true,
+    "scope_change": true,
+    "security_issue": true,
+    "unresolved_blocker": true,
+    "task_completed": true,
+    "critical_error": true,
+    "budget_limit": true,
+    "periodic_progress": true
+  },
+  "progress_minutes": 30,
+  "authorization_minutes": 30,
+  "budgets": {"max_minutes": null, "max_tokens": null}
+}
