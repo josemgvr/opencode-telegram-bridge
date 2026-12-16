@@ -20,6 +20,6 @@ Esta lista es una prueba de integración manual con un bot dedicado y datos fict
 - [ ] Probar `/stop` en un árbol ficticio con un agente activo y otra sesión ajena. Confirmar interrupciones, bloqueo posterior de peticiones y posibles resultados parciales.
 - [ ] Probar optional Ollama, batería e informe HTML con datos sintéticos si se anuncian como extensiones validadas.
 - [ ] Comprobar cierre, reinicio, revocación, permisos nativos y comportamiento de las dos suscripciones entre plugins reales.
-- [ ] Revisar licencias, dependencias, credenciales, historial y resultados CI antes de publicar.
+- [ ] Revisar las dependencias y los resultados de CI en Linux.
 
 No se ha probado OpenCode real ni Bot API real en este entorno. Los tests TypeScript ejecutan módulos, no compilan contra el SDK real. Windows queda fuera de esta release: la validación de DPAPI, ACL, NTFS y portabilidad del guard/configurador siguen pendientes. Las pruebas no constituyen una auditoría independiente exhaustiva.

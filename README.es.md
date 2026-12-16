@@ -6,7 +6,7 @@
 
 Integración local para recibir avisos de OpenCode y responder consultas del agente raíz desde un chat privado de Telegram. Incluye un perfil estricto de herramientas y un instalador de demostración que no modifica proyectos existentes.
 
-> Versión candidata a publicación 0.1.0 · Linux primero. El protocolo local es SDD Remote 23 (base V2.3.1). La versión de OpenCode indicada por el proyecto de origen es 2.5.1; esta edición se ha probado con dobles del SDK y no se ha certificado aún con un OpenCode real, un bot real ni Windows. No es una sandbox ni un producto oficial de OpenCode o Telegram.
+> Versión preliminar 0.1.0 para Linux. El protocolo local es SDD Remote 23 (base V2.3.1). La versión de OpenCode indicada por el proyecto de origen es 2.5.1; esta edición se ha probado con dobles del SDK y no se ha certificado aún con un OpenCode real, un bot real ni Windows. No es una sandbox ni un producto oficial de OpenCode o Telegram.
 
 ## Qué permite
 
@@ -159,7 +159,3 @@ Las pruebas Python usan un Telegram simulado y estado temporal; algunas ejercita
 ## Seguridad y privacidad
 
 Lee [SECURITY.md](SECURITY.md) antes de utilizarlo. Telegram para bots no es un canal de cifrado de extremo a extremo. Los filtros reducen las filtraciones accidentales pero no garantizan la detección de todos los secretos. Los plugins no aíslan el proceso de OpenCode, otros plugins, el proveedor de modelos, root ni procesos del mismo UID. No uses datos confidenciales en la demo. No publiques los registros, el estado, el historial ni los informes reales.
-
-## Estado de publicación y licencia
-
-Edición candidata. Consulta [la guía de publicación](docs/PUBLICATION.md) para conocer los pasos de validación. [`LICENSE-MIT.example`](LICENSE-MIT.example) es una propuesta, **no una licencia aplicada**. Ese archivo no concede permisos de redistribución.

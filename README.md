@@ -81,8 +81,6 @@ node --experimental-strip-types --test tests/*.test.ts
 
 [GitHub Actions](.github/workflows/tests.yml) is configured to run these checks on Ubuntu with Python 3.10 and 3.12. The suite does not require Telegram credentials or a model provider.
 
-## Security and license
+## Security
 
 See the [security model and reporting instructions](SECURITY.md). Telegram bot chats are not end-to-end encrypted. The tool checks do not sandbox OpenCode or protect against other processes running as your user. Keep bot tokens, authenticator seeds, ephemeral keys, and real session data out of the repository and demo recordings.
-
-[`LICENSE-MIT.example`](LICENSE-MIT.example) is a draft and does not grant a license. See the [publication checklist](docs/PUBLICATION.md).

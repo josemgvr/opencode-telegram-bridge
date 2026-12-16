@@ -25,4 +25,4 @@ El perfil estricto usa políticas nativas y guards adicionales. Se bloquean shel
 
 Desactiva el modo desde el operador local o `/revoke_all`; comprueba el estado y, si procede, detén OpenCode y el puente localmente. Revoca el token del bot en BotFather si se sospecha exposición y vuelve a vincular de forma controlada. Para TOTP, utiliza el procedimiento local `totp-reset` tras comprobar el estado, no compartas la semilla. No borres registros indiscriminadamente si necesitas investigar una incidencia.
 
-Una vez publicado el repositorio, utiliza el canal privado de notificación de vulnerabilidades del repositorio (si está habilitado). No publiques tokens, códigos, semillas, informes, datos personales ni procedimientos de explotación contra instalaciones ajenas. El propietario debe habilitar y mantener ese canal antes de anunciar soporte.
+Si el repositorio dispone de un canal privado de notificación de vulnerabilidades, úsalo para reportar incidencias. No publiques tokens, códigos, semillas, informes, datos personales ni procedimientos de explotación contra instalaciones ajenas.
